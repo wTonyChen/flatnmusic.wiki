@@ -1,11 +1,11 @@
 
 ***
 
-[🔗 在 Greasy Fork 上查看样式表](https://greasyfork.org/scripts/406821)
+[🔗 在 Greasy Fork 查看样式表](https://greasyfork.org/scripts/406821)
 
-[🔗 在 Greasy Fork 上查看辅助脚本](https://greasyfork.org/scripts/369688)
+[🔗 在 Greasy Fork 查看辅助脚本](https://greasyfork.org/scripts/369688)
 
-[🔗 在 userstyles.org 上查看](https://userstyles.org/styles/155372)
+[🔗 在 userstyles.org 查看](https://userstyles.org/styles/155372)
 
 ***
 
@@ -15,6 +15,6 @@
 
 [📖 帮助首页](https://github.com/wTonyChen/flatnmusic/wiki/)
 
-[📖 在 Stylus 对 UserCSS 版本样式表进行配置](https://github.com/wTonyChen/flatnmusic/wiki/%E5%9C%A8-Stylus-%E5%AF%B9-UserCSS-%E7%89%88%E6%9C%AC%E6%A0%B7%E5%BC%8F%E8%A1%A8%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE)
+[📖 在 Stylus 中对 UserCSS 版本样式表进行配置](https://github.com/wTonyChen/flatnmusic/wiki/%E5%9C%A8-Stylus-%E4%B8%AD%E5%AF%B9-UserCSS-%E7%89%88%E6%9C%AC%E6%A0%B7%E5%BC%8F%E8%A1%A8%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE)
 
 ***
