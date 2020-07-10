@@ -9,7 +9,7 @@
 
 ***
 
-[💡 在 GitHub Issues 进行提问、建议或报告问题](https://github.com/wTonyChen/flatnmusic/issues/new)
+[💡 欢迎在 GitHub Issues 进行提问、建议或报告问题](https://github.com/wTonyChen/flatnmusic/issues/new)
 
 ***
 
