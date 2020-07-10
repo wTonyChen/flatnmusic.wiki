@@ -17,4 +17,6 @@
 
 [**📖 在 Stylus 中对 UserCSS 版本样式表进行配置**](https://github.com/wTonyChen/flatnmusic/wiki/%E5%9C%A8-Stylus-%E4%B8%AD%E5%AF%B9-UserCSS-%E7%89%88%E6%9C%AC%E6%A0%B7%E5%BC%8F%E8%A1%A8%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE)
 
+[**📖 常见问题 **](https://github.com/wTonyChen/flatnmusic/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
 ***
