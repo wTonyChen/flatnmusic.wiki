@@ -6,6 +6,10 @@
 2. 点击` Stylus `图标
 3. 找到样式表，并点击右边的`齿轮`图标
 
+
+![Stylus 选项](https://raw.githubusercontent.com/wTonyChen/flatnmusic/master/screenshots/screenshot-options.jpg)
+
+
 # 配置选项
 
 如果您更改配置后如需恢复，只需在配置菜单中，点击最下方的`重置`按钮即可。
