@@ -5,7 +5,9 @@
 
 [🔗 在 Greasy Fork 查看辅助脚本](https://greasyfork.org/scripts/369688)
 
-[🔗 在 userstyles.org 查看](https://userstyles.org/styles/155372)
+[🔗 在 userstyles.org 查看新版](https://userstyles.org/styles/186848)
+
+[🔗 在 userstyles.org 查看旧版](https://userstyles.org/styles/155372)
 
 ***
 
