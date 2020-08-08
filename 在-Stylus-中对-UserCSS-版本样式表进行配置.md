@@ -7,7 +7,7 @@
 3. 找到样式表，并点击右边的`齿轮`图标
 
 
-![Stylus 选项](https://raw.githubusercontent.com/wTonyChen/flatnmusic/master/screenshots/screenshot-options.png)
+![Stylus 选项](https://wtonychen.github.io/flatnmusic/screenshots/screenshot-options.png)
 
 
 # 配置选项
